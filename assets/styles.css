@@ -54,6 +54,8 @@ h3 { margin: 0; font-size: 15px; font-weight: 700; line-height: 1.4; }
 .publication-text-only { grid-template-columns: minmax(0, 1fr); }
 .publication-image { display: block; width: 100%; }
 .publication-image img, .publication-image svg { display: block; width: 100%; height: auto; }
+.fes-hardware-pair { display: grid; grid-template-columns: 1.090737fr .405286fr; gap: 8px; align-items: center; }
+.fes-hardware-pair svg { overflow: hidden; }
 .publication-media { min-width: 0; margin: 0; }
 .publication-media video { display: block; width: 100%; height: auto; background: #111; }
 .atlas-pair { display: grid; grid-template-columns: 0.824427fr 1.219239fr; gap: 2px; align-items: start; }
