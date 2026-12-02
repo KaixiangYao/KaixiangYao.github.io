@@ -53,7 +53,7 @@ h3 { margin: 0; font-size: 15px; font-weight: 700; line-height: 1.4; }
 .publication { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 24px; padding: 20px; align-items: center; }
 .publication-text-only { grid-template-columns: minmax(0, 1fr); }
 .publication-image { display: block; width: 100%; }
-.publication-image img { display: block; width: 100%; height: auto; }
+.publication-image img, .publication-image svg { display: block; width: 100%; height: auto; }
 .publication-media { min-width: 0; margin: 0; }
 .publication-media video { display: block; width: 100%; height: auto; background: #111; }
 .atlas-pair { display: grid; grid-template-columns: 0.824427fr 1.219239fr; gap: 2px; align-items: start; }
