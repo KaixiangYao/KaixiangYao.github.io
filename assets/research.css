@@ -59,7 +59,14 @@ sup{font-size:.78em;line-height:0}
 .experience-item+.experience-item{border-top:1px solid #e7eaed}
 .experience-date,.experience-detail{color:var(--muted);font-size:1rem}
 .experience-date{font-variant-numeric:tabular-nums;line-height:1.6}
-.experience-item h3{font-size:1.16rem;margin-bottom:3px}
+.experience-item h3{font-size:1.16rem;line-height:1.4;margin-bottom:3px}
+.collaborators{color:var(--muted);font-size:1rem;font-weight:400;letter-spacing:normal}
+.collaborators::before{content:"·";margin:0 .4em 0 .15em}
+.collaborators a{white-space:nowrap}
+@media(max-width:940px){
+  .collaborators{display:block;margin-top:2px}
+  .collaborators::before{content:none}
+}
 #service{margin-top:40px}
 #service .section-head{margin-bottom:17px}
 footer{margin-top:60px;padding:22px 0 38px;display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.925rem}
