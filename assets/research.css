@@ -19,6 +19,7 @@ a:hover,button:hover{text-decoration:underline;text-underline-offset:4px}
 .icon{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round;flex:none}
 .page{width:min(1040px,89%);margin:auto}
 header{display:grid;grid-template-columns:minmax(0,1fr) 226px;grid-template-rows:auto auto auto;align-content:center;column-gap:clamp(42px,7vw,102px);padding:54px 0 49px}
+.portrait-frame{display:contents}
 .portrait{grid-area:1/2/4/3;align-self:center;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 95%;border-radius:5px}
 .bio{font-size:1.125rem;line-height:1.48;max-width:76ch;text-wrap:pretty}
 .bio p+p{margin-top:12px}
@@ -80,11 +81,12 @@ footer{margin-top:60px;padding:22px 0 38px;display:flex;justify-content:space-be
 }
 @media(max-width:740px){
   .page{width:min(90%,560px)}
-  header{grid-template-columns:1fr 24%;column-gap:12px;align-items:center;padding:30px 0 40px}
-  .portrait{grid-area:1/2;aspect-ratio:1/1.12;max-width:105px;justify-self:end}
+  header{grid-template-columns:1fr min(31vw,132px);column-gap:12px;align-items:center;padding:23px 0 33px}
+  .portrait-frame{display:block;grid-area:1/2;aspect-ratio:9/10;overflow:hidden;border-radius:5px}
+  .portrait{display:block;height:100%;object-position:50% 90%;transform:scale(1.60);transform-origin:50% 68%}
   h1{font-size:clamp(2.22rem,9.2vw,3.45rem);margin:0}
   .bio,.contact{grid-column:1/-1}
-  .bio{margin-top:19px;font-size:1.0625rem;line-height:1.46}
+  .bio{margin-top:16px;font-size:1.0625rem;line-height:1.46}
   .contact{margin-top:15px;gap:4px 18px;font-size:1rem}
   .contact>*{gap:5px}
   .contact .icon{width:16px;height:16px}
@@ -105,8 +107,10 @@ footer{margin-top:60px;padding:22px 0 38px;display:flex;justify-content:space-be
   .contact a:last-child{min-width:18px}
   .contact a:last-child .icon{display:block;width:15px;height:15px}
 }
+@media(max-width:365px){
+  h1{font-size:8.5vw}
+}
 @media(max-width:360px){
-  h1{font-size:2.02rem}
   .contact{font-size:.94rem}
   .note{width:100%}
 }
