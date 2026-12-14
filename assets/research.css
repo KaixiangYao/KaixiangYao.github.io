@@ -1,8 +1,9 @@
-@font-face{font-family:Newsreader;src:url(fonts/newsreader.woff2) format('woff2');font-weight:200 800;font-display:swap}
-@font-face{font-family:Source;src:url(fonts/source-sans-3.woff2) format('woff2');font-weight:200 900;font-display:swap}
-:root{--ink:#17212d;--body:#34404d;--link:#185e9f;--line:#d9dfe4;--muted:#536170;--gold:#945415;--serif:Newsreader,Georgia,serif}
+/* Keep line breaks stable while the browser decodes the bundled fonts. */
+@font-face{font-family:BodyFallback;src:local(Arial);size-adjust:94%}
+@font-face{font-family:TitleFallback;src:local("Times New Roman");size-adjust:96%}
+:root{--ink:#17212d;--body:#34404d;--link:#185e9f;--line:#d9dfe4;--muted:#536170;--gold:#945415;--serif:Newsreader,TitleFallback,Georgia,serif}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:var(--body);font:400 1.0625rem/1.48 Source,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:#fff;color:var(--body);font:400 1.0625rem/1.48 Source,BodyFallback,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p{margin:0}
 h1,h2,h3,strong{color:var(--ink)}
 h1,h2{font-family:var(--serif);font-weight:490;line-height:1.1;letter-spacing:-.035em}
